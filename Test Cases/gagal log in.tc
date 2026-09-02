@@ -1,9 +1,0 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<TestCaseEntity>
-   <description></description>
-   <name>gagal log in</name>
-   <tag></tag>
-   <comment></comment>
-   <recordOption>OTHER</recordOption>
-   <testCaseGuid>1f1a911d-2e0d-48e5-889e-5851181c3bd1</testCaseGuid>
-</TestCaseEntity>

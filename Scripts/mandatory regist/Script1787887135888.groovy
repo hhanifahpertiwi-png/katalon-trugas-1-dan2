@@ -27,7 +27,7 @@ WebUI.setText(findTestObject('Object Repository/validation mandatory field/Page_
     'siri')
 
 WebUI.setText(findTestObject('Object Repository/validation mandatory field/Page_Automation Exercise - Signup  Login/input_New User Signup_email'), 
-    'sitisofur1@gmail.com')
+    'sitiansorty@gmail.com')
 
 WebUI.click(findTestObject('Object Repository/validation mandatory field/Page_Automation Exercise - Signup  Login/button_Signup'))
 
